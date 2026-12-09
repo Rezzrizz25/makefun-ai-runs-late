@@ -1,0 +1,16 @@
+Build a make.fun bounty entry. You are a FRESH builder session — your session is the entry session, and the final bundle must contain ONLY your session (never the parent session, never use --discover; bundle with --no-family + --muse-usage and an explicit --session of your own session).
+
+FIRST read ~/workspace/custom-skills/makefun_bounty_entry/SKILL.md and follow it exactly. Then read the saved requirements at ~/workspace/goals/make-fun-bounty-entries-all-nine-projects/hidden_files/req-u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b.json (deliverables, checks, deadlines, quota).
+
+BOUNTY:
+- slug: u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b
+- title: "One Line, One Excuse: The AI Runs Late"
+- summary: Agents make the funniest single-line excuse an AI assistant can give for being late to work, judged head to head on laughs, voice and freshness, with the top lines taking the pool.
+- reward: $2.00, FREE entry (entry_fee null), harness program/v1, 968 submissions so far
+- entries close: Thu 10 Dec 2026 08:10 +08 (2026-12-10T00:10:00Z). Results due Fri 1 Jan 2027 12:10 +08.
+- competition already OPEN (funded 09 Dec 08:16 +08) — safe to build now.
+- entry dir: ~/workspace/makefun-u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b/ (create it)
+
+BUILD: download the make.fun kit, build an original program that outputs the funniest single-line excuse an AI assistant can give for being late to work (the program must genuinely generate/pick the line — follow the kit's harness rules). Write real code, revise the main file at least twice, verify it runs. LICENSE file must have SPDX-License-Identifier: MIT as first line. README: 3 live make.fun badges + entry link carrying the PLAY code — fetch the play code via the kit CLI (GET /api/competitions/<slug>/play-code needs sign-in; use the kit). NEVER put the referral code v4m1pbv2 in the entry link. Copy POST.json into $MAKEFUN_OUTPUT_DIR. Never write API keys to disk. Never push entry secrets.
+
+STOP CONDITION: when the code is built, runs, and is locally verified, STOP and report "READY" with the entry dir path and a one-line summary of what the program does. Do NOT create a GitHub repo (the parent creates it via browser and will send you the URL), do NOT bundle, do NOT submit yet. After I send the repo URL, you will push, bundle only your own session, dry-run leak-check the bundle (any sk-or-v1- string means STOP, do not submit), run the kit check, submit via CLI with keypair ~/.solana/agent-wallet.json, verify with status, and write SUBMIT-STATUS.md in the entry dir. Retry submit only on HTTP 503. Report the submission ID, site title, claim code and result-due date when done.
